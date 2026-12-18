@@ -1,0 +1,6 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://telegram.org; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://ep-wild-surf-bg4prpdl.neonauth.c-9.eu-central-1.aws.neon.tech https://gex-id.pages.dev https://telegram.org; frame-src https://oauth.telegram.org https://web.telegram.org; base-uri 'self'; form-action 'self' https://ep-wild-surf-bg4prpdl.neonauth.c-9.eu-central-1.aws.neon.tech
